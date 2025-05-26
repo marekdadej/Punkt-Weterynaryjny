@@ -12,8 +12,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>k3ogaoxw1z</Fingerprint>
-      <Integrity>AJih+pwFZwNp2JH4zye9BjT8Em9+nlZmc0gm2/WdIJQ=</Integrity>
+      <Fingerprint>os3qv963hp</Fingerprint>
+      <Integrity>uPjmpTaoWKgPPhUE7RDbJcuWwR+FIm9VBygiJYaI6gs=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</OriginalItemSpec>
@@ -1206,23 +1206,23 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\jquery\LICENSE.txt'))</OriginalItemSpec>
     </StaticWebAsset>
-    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\PunktWeterynaryjny.z9j7edf0gq.bundle.scp.css'))">
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\PunktWeterynaryjny.f6p2y57eyx.bundle.scp.css'))">
       <SourceType>Package</SourceType>
       <SourceId>PunktWeterynaryjny</SourceId>
       <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
       <BasePath>_content/PunktWeterynaryjny</BasePath>
-      <RelativePath>PunktWeterynaryjny.z9j7edf0gq.bundle.scp.css</RelativePath>
+      <RelativePath>PunktWeterynaryjny.f6p2y57eyx.bundle.scp.css</RelativePath>
       <AssetKind>All</AssetKind>
       <AssetMode>Reference</AssetMode>
       <AssetRole>Primary</AssetRole>
       <RelatedAsset></RelatedAsset>
       <AssetTraitName>ScopedCss</AssetTraitName>
       <AssetTraitValue>ProjectBundle</AssetTraitValue>
-      <Fingerprint>z9j7edf0gq</Fingerprint>
-      <Integrity>qZBfAOtZMJzFRjBRPa5Mr8THH3aAqjY27gWAvf3ZSNs=</Integrity>
+      <Fingerprint>f6p2y57eyx</Fingerprint>
+      <Integrity>93GFGXjDkJkB6Q9/jJ9xnMTM368MV9X7imOJV3czf1M=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\PunktWeterynaryjny.z9j7edf0gq.bundle.scp.css'))</OriginalItemSpec>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\PunktWeterynaryjny.f6p2y57eyx.bundle.scp.css'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>
 </Project>
