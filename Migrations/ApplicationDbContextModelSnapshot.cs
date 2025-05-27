@@ -323,6 +323,29 @@ namespace PunktWeterynaryjny.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Products");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Description = "Skuteczny lek na ból",
+                            Name = "Lek przeciwbólowy",
+                            Price = 19.99m
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Description = "Suplement witaminowy",
+                            Name = "Witamina dla psa",
+                            Price = 29.50m
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Description = "Ochrona przed pchłami",
+                            Name = "Preparat na pchły",
+                            Price = 49.00m
+                        });
                 });
 
             modelBuilder.Entity("PunktWeterynaryjny.Models.TreatmentPlan", b =>
