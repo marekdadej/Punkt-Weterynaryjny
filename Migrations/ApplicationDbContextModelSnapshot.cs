@@ -258,6 +258,9 @@ namespace PunktWeterynaryjny.Migrations
                     b.Property<DateTime>("OrderDate")
                         .HasColumnType("TEXT");
 
+                    b.Property<int>("PaymentMethod")
+                        .HasColumnType("INTEGER");
+
                     b.Property<string>("ShippingAddress")
                         .IsRequired()
                         .HasColumnType("TEXT");
@@ -334,7 +337,7 @@ namespace PunktWeterynaryjny.Migrations
                             Description = "Skuteczny lek na ból",
                             Name = "Lek przeciwbólowy",
                             Price = 19.99m,
-                            Stock = 0
+                            Stock = 5
                         },
                         new
                         {
@@ -342,7 +345,7 @@ namespace PunktWeterynaryjny.Migrations
                             Description = "Suplement witaminowy",
                             Name = "Witamina dla psa",
                             Price = 29.50m,
-                            Stock = 0
+                            Stock = 10
                         },
                         new
                         {
@@ -350,7 +353,7 @@ namespace PunktWeterynaryjny.Migrations
                             Description = "Ochrona przed pchłami",
                             Name = "Preparat na pchły",
                             Price = 49.00m,
-                            Stock = 0
+                            Stock = 15
                         });
                 });
 
