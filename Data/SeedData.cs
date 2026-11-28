@@ -39,7 +39,7 @@ namespace PunktWeterynaryjny.Data
 			await CreateUserWithRoleAsync(
 				userManager, logger,
 				email: "pracownik@punktweterynaryjny.pl",
-				password: "***REMOVED***",
+				password: Environment.GetEnvironmentVariable("SEED_EMPLOYEE_PASSWORD"),
 				role: "Pracownik"
 			);
 
@@ -47,7 +47,7 @@ namespace PunktWeterynaryjny.Data
 			await CreateUserWithRoleAsync(
 				userManager, logger,
 				email: "wlasciciel@punktweterynaryjny.pl",
-				password: "***REMOVED***",
+				password: Environment.GetEnvironmentVariable("SEED_OWNER_PASSWORD"),
 				role: "Właściciel"
 			);
 		}
@@ -59,6 +59,14 @@ namespace PunktWeterynaryjny.Data
 			string password,
 			string role)
 		{
+			// Haseł kont startowych nie trzymamy w repozytorium - podaj je w zmiennych środowiskowych
+			// SEED_EMPLOYEE_PASSWORD i SEED_OWNER_PASSWORD. Gdy brak hasła, konto nie jest tworzone.
+			if (string.IsNullOrWhiteSpace(password))
+			{
+				logger.LogWarning($"Brak hasła startowego dla '{email}' (zmienna środowiskowa) - konto nie zostało utworzone.");
+				return;
+			}
+
 			var existingUser = await userManager.FindByEmailAsync(email);
 			if (existingUser == null)
 			{
